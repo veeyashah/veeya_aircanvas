@@ -1,0 +1,6 @@
+venv312/
+venv314/
+__pycache__/
+*.pyc
+.vscode/
+*.log
